@@ -1,0 +1,131 @@
+[
+ {
+  "id": "massup",
+  "name": "Mass Up",
+  "format": "2000 g",
+  "brand": "",
+  "desc": "Complément alimentaire en poudre à diluer, recommandé en période d’augmentation de la masse musculaire. Il associe concentré de protéines de lactosérum, glucides, créatine et taurine. Sans aspartame. À préparer avec 100 g de poudre dans 200 ml d’eau ou de lait.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "whey",
+  "name": "100% Whey Premium",
+  "format": "2000 g",
+  "brand": "",
+  "desc": "Complément alimentaire en poudre à diluer, à base de concentré de protéines de lactosérum (95 %). Sans sucres ajoutés, sans aspartame. À préparer avec 30 g de poudre dans 200 ml d’eau, deux fois par jour.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "collagene",
+  "name": "Collagène Marin 2.0",
+  "format": "300 g",
+  "brand": "",
+  "desc": "Peptides de collagène marin hydrolysé, enrichis en coenzyme Q10, vitamine C, acide hyaluronique et glycine. Le collagène est une protéine présente dans la peau, les cheveux, les cartilages, les tendons et les ligaments : il aide à soutenir les articulations et la récupération après l’effort. Sans aspartame.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "zumub",
+  "name": "Créatine Monohydrate",
+  "format": "100 g",
+  "brand": "Zumub",
+  "desc": "Monohydrate de créatine de haute pureté (99,5 %), sans arôme. La créatine contribue à augmenter la performance physique lors d’exercices courts et intenses ; l’effet s’obtient avec une prise quotidienne de 3 g. À mélanger : une dosette de 3 g dans 250 ml d’eau ou dans la boisson de ton choix, une fois par jour.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "activlab",
+  "name": "Créatine ActivLab",
+  "format": "300 g",
+  "brand": "ActivLab",
+  "desc": "Monohydrate de créatine enrichi en taurine, en poudre pour boisson à l’arôme orange, avec édulcorant. La créatine augmente la performance physique lors d’exercices courts et intenses ; chaque portion apporte 4,05 g de monohydrate de créatine. À dissoudre : une mesure (6 g) dans 375 ml d’eau.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "isolate",
+  "name": "100% Isolate De Luxe Zero",
+  "format": "700 g",
+  "brand": "",
+  "desc": "Complément alimentaire en poudre à diluer, à base d’isolat de protéines de lactosérum (85 % de protéines), sans graisses et sans sucres. À préparer avec 30 g de poudre dans 200 ml d’eau, jusqu’à deux fois par jour. Le sachet contient 23 portions.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "gorilla",
+  "name": "Black Gorilla Ice Pump",
+  "format": "300 g",
+  "brand": "ActivLab",
+  "desc": "Complément alimentaire pré-entraînement en poudre, à l’arôme limonade à la fraise, avec édulcorants. Mélange multi-ingrédients à base de L-citrulline (3000 mg), de bêta-alanine (2400 mg), d’AAKG et de niacine par portion. À préparer avec 10 g (2 mesures) dans 240 ml d’eau.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "glutamine",
+  "name": "Pure Glutamine",
+  "format": "500 g",
+  "brand": "Workout Nutrition",
+  "desc": "L-glutamine 100 % micronisée et biodisponible, pour la récupération après l’entraînement. Indispensable à la synthèse des protéines musculaires, elle limite l’oxydation de la leucine, maintient un bilan azoté positif et réduit le catabolisme musculaire. Poudre neutre : 5 g de produit dans de l’eau, 2 fois par jour, dont une après l’entraînement.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "wpc",
+  "name": "WPC 80 Standard",
+  "format": "700 g",
+  "brand": "ActivLab",
+  "desc": "Complément alimentaire en poudre à base de concentré de protéines de lactosérum (WPC 80), à l’arôme vanille, sans sucres ajoutés et sans aspartame. À diluer dans de l’eau ou du lait, pour accompagner l’entraînement et couvrir les apports quotidiens en protéines. Sachet refermable de 700 g.",
+  "variantLabel": "",
+  "variants": []
+ },
+ {
+  "id": "mass5",
+  "name": "Mass Up 5 kg",
+  "format": "5000 g",
+  "brand": "",
+  "desc": "Complément alimentaire en poudre à diluer, « Carbo-Protein Complex » avec formule avancée à la créatine et à la taurine, recommandé en période de prise de masse musculaire. Sans aspartame. Grand sachet de 5000 g avec poignée.",
+  "variantLabel": "Saveur",
+  "variants": [
+   "Oreo",
+   "Vanille",
+   "Banane"
+  ]
+ },
+ {
+  "id": "shaker",
+  "name": "Shaker Mr Complément",
+  "format": "",
+  "brand": "Mr Complément",
+  "desc": "Shaker à bouchon rabattable, pour préparer tes boissons protéinées et tes compléments : verse ton liquide, ajoute ta poudre, ferme et secoue. Disponible en quatre coloris : bleu, noir, rouge et vert fluo. Aux couleurs de Mr Complément, livré sous film plastique.",
+  "variantLabel": "Couleur",
+  "variants": [
+   "Bleu",
+   "Noir",
+   "Rouge",
+   "Vert fluo"
+  ]
+ },
+ {
+  "id": "ostrovit",
+  "name": "Collagen + Vitamin C",
+  "format": "400 g",
+  "brand": "OstroVit",
+  "desc": "Collagène bovin hydrolysé (8700 mg par portion) enrichi en vitamine C (500 mg par portion), à l’arôme cassis. Une portion par jour pendant 40 jours : 10 g de poudre à diluer dans 200 ml d’eau.",
+  "variantLabel": "Saveur",
+  "variants": [
+   "Cassis",
+   "Framboise"
+  ]
+ },
+ {
+  "id": "blackwolf",
+  "name": "Black Wolf",
+  "format": "300 g",
+  "brand": "ActivLab",
+  "desc": "Pré-workout en poudre ActivLab, « 100 % legal », au goût multifruits : une formule avec bêta-alanine, créatine monohydrate, caféine et vitamines du groupe B, à prendre avant l’entraînement. Pot de 300 g.",
+  "variantLabel": "",
+  "variants": []
+ }
+]
