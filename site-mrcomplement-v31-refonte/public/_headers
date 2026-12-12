@@ -1,0 +1,39 @@
+# En-têtes de sécurité envoyés avec les pages du site.
+# La politique de contenu (CSP) est en mode « rapport seulement » : elle ne bloque rien pour l'instant,
+# elle signale seulement dans la console du navigateur ce qu'elle bloquerait. Pour l'activer après vérification,
+# remplace « Content-Security-Policy-Report-Only » par « Content-Security-Policy » (voir le guide).
+# ATTENTION : les empreintes 'sha256-…' correspondent au contenu exact des scripts de la page ;
+# elles sont recalculées à chaque nouvelle version du site (ne pas les modifier à la main).
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Strict-Transport-Security: max-age=31536000
+
+/
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-H2/QBqPgHBM/IcOD2pYn3/+GA6aHxSgRM6POt40JOMQ=' 'sha256-4b9xU52N5yZZju2ehDBYgpdiDPMN2jRSvvNnjTOeQSQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+/index.html
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-H2/QBqPgHBM/IcOD2pYn3/+GA6aHxSgRM6POt40JOMQ=' 'sha256-4b9xU52N5yZZju2ehDBYgpdiDPMN2jRSvvNnjTOeQSQ='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; media-src 'self' data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+/admin
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-6NTOYl/nyjBPnCQ/2yA6rBqaMSP+w8ujJCDyOy603is=' 'sha256-igPwcdmwMj0F0EUqyyvLJwmAZvRxhNY/6zeZoIQDmNk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/admin.html
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'sha256-6NTOYl/nyjBPnCQ/2yA6rBqaMSP+w8ujJCDyOy603is=' 'sha256-igPwcdmwMj0F0EUqyyvLJwmAZvRxhNY/6zeZoIQDmNk='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/catalog.json
+  Cache-Control: no-store
+
+/sw.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
